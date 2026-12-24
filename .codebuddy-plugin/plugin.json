@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "safe-guard",
+  "version": "1.0.0",
+  "description": "Lightweight zero-injection security guard for WorkBuddy: protects sensitive files, blocks dangerous commands, and backs up files before edits without triggering endpoint security alerts.",
+  "author": {
+    "name": "kiwiYHuang"
+  },
+  "repository": "https://github.com/kiwiYHuang/workbuddy-safe-guard",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "guard",
+    "sandbox-alternative",
+    "backup",
+    "hooks"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "輕量安全守衛",
+          "en": "Safe Guard"
+        },
+        "description": {
+          "zh": "免沙箱注入的安全護欄：支援獨立開關敏感檔案保護、高危指令攔截與改檔前自動備份，與企業端點安全軟體完全相容。",
+          "en": "Zero-injection security guard with toggleable sensitive file protection, dangerous command blocking, and pre-edit auto backup. Fully compatible with enterprise endpoint security software."
+        }
+      }
+    }
+  }
+}
